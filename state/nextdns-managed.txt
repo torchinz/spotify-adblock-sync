@@ -217,6 +217,7 @@ analytics.meaww.com
 analytics.spotify.com
 analytics.strapi.io
 analytics.tiendaenoferta.com
+analytics.vixcloud.cc
 analytiwave.com
 anatomicallylaborer.com
 anc-whatsapp.com
