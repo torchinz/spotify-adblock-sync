@@ -836,6 +836,7 @@ d13nu0oomnx5ti.cloudfront.net
 d19f0dp1dh77jq.cloudfront.net
 d1b0fk9ns6n0w9.cloudfront.net
 d1pozdfelzfhyt.cloudfront.net
+d33f51dyacx7bd.cloudfront.net
 d3so1q8pr29y0t.cloudfront.net
 d3t9nyds4ufoqz.cloudfront.net
 dabaicai.com
@@ -869,6 +870,7 @@ dazactivator.com
 dbcache-whatsapp.com
 dbs.applerewardsstore.com
 dc.tensgpt.com
+dcbbwymp1bhlf.cloudfront.net
 dcrtb-pixel.com
 ddacn6pr5v0tl.cloudfront.net
 deal-defeat.com

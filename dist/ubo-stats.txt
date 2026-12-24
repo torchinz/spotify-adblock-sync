@@ -1,6 +1,6 @@
       1 ALB-0                        🇦🇱al 🇽🇰xk: Adblock List for Albania
       5 BGR-0                        🇧🇬bg: Bulgarian Adblock list
-   6237 CHN-0                        🇨🇳cn 🇹🇼tw: AdGuard Chinese (中文)
+   5871 CHN-0                        🇨🇳cn 🇹🇼tw: AdGuard Chinese (中文)
      93 CZE-0                        🇨🇿cz 🇸🇰sk: EasyList Czech and Slovak
     332 DEU-0                        🇩🇪de 🇨🇭ch 🇦🇹at: EasyList Germany
       2 EST-0                        🇪🇪ee: Eesti saitidele kohandatud filter
@@ -9,7 +9,7 @@
      29 GRC-0                        🇬🇷gr 🇨🇾cy: Greek AdBlock Filter
      17 HRV-0                        🇭🇷hr 🇷🇸rs: Dandelion Sprout's Serbo-Croatian filters
     152 HUN-0                        🇭🇺hu: hufilter
-    436 IDN-0                        🇮🇩id 🇲🇾my: ABPindo
+    438 IDN-0                        🇮🇩id 🇲🇾my: ABPindo
      22 IND-0                        🇮🇳in 🇱🇰lk 🇳🇵np: IndianList
       0 IRN-0                        🇮🇷ir: فارسی (Persian)
       2 ISL-0                        🇮🇸is: Icelandic ABP List
@@ -23,7 +23,7 @@
      69 NLD-0                        🇳🇱nl 🇧🇪be: AdGuard Dutch
     150 NOR-0                        🇳🇴no 🇩🇰dk 🇮🇸is: Dandelion Sprouts nordiske filtre
     298 POL-0                        🇵🇱pl: Oficjalne Polskie Filtry do uBlocka Origin
-  24638 POL-3                        🇵🇱pl: CERT.PL's Warning List
+  24707 POL-3                        🇵🇱pl: CERT.PL's Warning List
      99 ROU-1                        🇷🇴ro 🇲🇩md: Romanian Ad (ROad) Block List Light
       0 RUS-0                        🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList
     528 RUS-1                        🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList: Counters
@@ -34,24 +34,24 @@
    1586 UKR-0                        🇺🇦ua: AdGuard Ukrainian
      71 VIE-1                        🇻🇳vn: ABPVN List
     194 adguard-cookies              AdGuard – Cookie Notices
-  14890 adguard-generic              AdGuard – Ads
-    936 adguard-mobile               AdGuard – Mobile Ads
+  14896 adguard-generic              AdGuard – Ads
+    937 adguard-mobile               AdGuard – Mobile Ads
       2 adguard-mobile-app-banners   AdGuard – Mobile App Banners
      15 adguard-other-annoyances     AdGuard – Other Annoyances
-    422 adguard-popup-overlays       AdGuard – Popup Overlays
+    423 adguard-popup-overlays       AdGuard – Popup Overlays
      49 adguard-social               AdGuard – Social Widgets
 SKIP  adguard-spyware-url          strips URL parameters; contains no domains
     261 adguard-widgets              AdGuard – Widgets
      75 ara-0                        🇪🇬eg 🇸🇦sa 🇲🇦ma 🇩🇿dz: Liste AR
 SKIP  block-lan                    would block your own router, printer and other LAN devices
-  14984 curben-phishing              Phishing URL Blocklist
+  14775 curben-phishing              Phishing URL Blocklist
   13119 dpollock-0                   Dan Pollock’s hosts file
-  52826 easylist                     EasyList
+  53167 easylist                     EasyList
     321 easylist-annoyances          EasyList – Other Annoyances
     181 easylist-chat                EasyList – Chat Widgets
      24 easylist-newsletters         EasyList – Newsletter Notices
     203 easylist-notifications       EasyList – Notifications
-  47508 easyprivacy                  EasyPrivacy
+  47520 easyprivacy                  EasyPrivacy
      23 fanboy-ai-suggestions        EasyList – AI Widgets
     317 fanboy-cookiemonster         EasyList – Cookie Notices
      61 fanboy-social                EasyList – Social Widgets
@@ -60,7 +60,7 @@ SKIP  block-lan                    would block your own router, printer and othe
      88 spa-0                        🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: EasyList Spanish
     174 spa-1                        🇪🇸es 🇦🇷ar 🇧🇷br 🇵🇹pt: AdGuard Spanish/Portuguese
       0 ublock-annoyances            uBlock filters – Annoyances
-   3188 ublock-badware               uBlock filters – Badware risks
+   3190 ublock-badware               uBlock filters – Badware risks
       1 ublock-cookies-adguard       uBlock filters – Cookie Notices
       1 ublock-cookies-easylist      uBlock filters – Cookie Notices
 SKIP  ublock-experimental          uBO's own staging list; known to break sites
@@ -68,6 +68,6 @@ SKIP  ublock-experimental          uBO's own staging list; known to break sites
     105 ublock-privacy               uBlock filters – Privacy
       8 ublock-quick-fixes           uBlock filters – Quick fixes
 SKIP  ublock-unbreak               allow rules only
-    715 urlhaus-1                    Online Malicious URL Blocklist
+    658 urlhaus-1                    Online Malicious URL Blocklist
 
-lists used 67/67 | raw 191601 | exceptions 106 | final (subdomains collapsed) 175654 | NextDNS part 3395
+lists used 67/67 | raw 191441 | exceptions 106 | final (subdomains collapsed) 175699 | NextDNS part 3397
