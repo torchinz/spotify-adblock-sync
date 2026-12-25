@@ -1,6 +1,6 @@
       1 ALB-0                        🇦🇱al 🇽🇰xk: Adblock List for Albania
       5 BGR-0                        🇧🇬bg: Bulgarian Adblock list
-   5871 CHN-0                        🇨🇳cn 🇹🇼tw: AdGuard Chinese (中文)
+   5878 CHN-0                        🇨🇳cn 🇹🇼tw: AdGuard Chinese (中文)
      93 CZE-0                        🇨🇿cz 🇸🇰sk: EasyList Czech and Slovak
     332 DEU-0                        🇩🇪de 🇨🇭ch 🇦🇹at: EasyList Germany
       2 EST-0                        🇪🇪ee: Eesti saitidele kohandatud filter
@@ -22,8 +22,8 @@
     139 MKD-0                        🇲🇰mk: Macedonian adBlock Filters
      69 NLD-0                        🇳🇱nl 🇧🇪be: AdGuard Dutch
     150 NOR-0                        🇳🇴no 🇩🇰dk 🇮🇸is: Dandelion Sprouts nordiske filtre
-    298 POL-0                        🇵🇱pl: Oficjalne Polskie Filtry do uBlocka Origin
-  24707 POL-3                        🇵🇱pl: CERT.PL's Warning List
+    301 POL-0                        🇵🇱pl: Oficjalne Polskie Filtry do uBlocka Origin
+  24397 POL-3                        🇵🇱pl: CERT.PL's Warning List
      99 ROU-1                        🇷🇴ro 🇲🇩md: Romanian Ad (ROad) Block List Light
       0 RUS-0                        🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList
     528 RUS-1                        🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: RU AdList: Counters
@@ -44,14 +44,14 @@ SKIP  adguard-spyware-url          strips URL parameters; contains no domains
     261 adguard-widgets              AdGuard – Widgets
      75 ara-0                        🇪🇬eg 🇸🇦sa 🇲🇦ma 🇩🇿dz: Liste AR
 SKIP  block-lan                    would block your own router, printer and other LAN devices
-  14775 curben-phishing              Phishing URL Blocklist
-  13119 dpollock-0                   Dan Pollock’s hosts file
-  53167 easylist                     EasyList
+  14505 curben-phishing              Phishing URL Blocklist
+  13116 dpollock-0                   Dan Pollock’s hosts file
+  53505 easylist                     EasyList
     321 easylist-annoyances          EasyList – Other Annoyances
     181 easylist-chat                EasyList – Chat Widgets
      24 easylist-newsletters         EasyList – Newsletter Notices
     203 easylist-notifications       EasyList – Notifications
-  47520 easyprivacy                  EasyPrivacy
+  47537 easyprivacy                  EasyPrivacy
      23 fanboy-ai-suggestions        EasyList – AI Widgets
     317 fanboy-cookiemonster         EasyList – Cookie Notices
      61 fanboy-social                EasyList – Social Widgets
@@ -60,7 +60,7 @@ SKIP  block-lan                    would block your own router, printer and othe
      88 spa-0                        🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: EasyList Spanish
     174 spa-1                        🇪🇸es 🇦🇷ar 🇧🇷br 🇵🇹pt: AdGuard Spanish/Portuguese
       0 ublock-annoyances            uBlock filters – Annoyances
-   3190 ublock-badware               uBlock filters – Badware risks
+   3191 ublock-badware               uBlock filters – Badware risks
       1 ublock-cookies-adguard       uBlock filters – Cookie Notices
       1 ublock-cookies-easylist      uBlock filters – Cookie Notices
 SKIP  ublock-experimental          uBO's own staging list; known to break sites
@@ -68,6 +68,6 @@ SKIP  ublock-experimental          uBO's own staging list; known to break sites
     105 ublock-privacy               uBlock filters – Privacy
       8 ublock-quick-fixes           uBlock filters – Quick fixes
 SKIP  ublock-unbreak               allow rules only
-    658 urlhaus-1                    Online Malicious URL Blocklist
+    652 urlhaus-1                    Online Malicious URL Blocklist
 
-lists used 67/67 | raw 191441 | exceptions 106 | final (subdomains collapsed) 175699 | NextDNS part 3397
+lists used 67/67 | raw 191271 | exceptions 106 | final (subdomains collapsed) 175728 | NextDNS part 3398
