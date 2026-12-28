@@ -641,6 +641,7 @@ ccleaner.lat
 ccleaner.lol
 ccleaner.mom
 ccm.merudata.app
+cdburnerxp.com
 cdn.710k.com
 cdn.pushcrew.com
 cdnbot-whatsapp.com
